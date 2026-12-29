@@ -1,6 +1,6 @@
 # DRP Portal
 
-The start page for DRP BuildLab's internal tools: after one Microsoft sign-in it shows a tile per app (DRP Operational, CMS, Client zone admin) and a Log out button.
+The start page for DRP BuildLab's internal tools: after one Microsoft sign-in it shows a tile per app (DRP Operational, CMS, Client zone admin, Video board) and a Log out button.
 
 | Environment | Address |
 |---|---|

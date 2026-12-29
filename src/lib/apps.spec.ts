@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { appTiles } from './apps.ts';
 
 describe('appTiles', () => {
-	it('lists the three apps in a fixed order', () => {
-		expect(appTiles({}).map((t) => t.id)).toEqual(['operational', 'cms', 'clientzone']);
+	it('lists the four apps in a fixed order', () => {
+		expect(appTiles({}).map((t) => t.id)).toEqual(['operational', 'cms', 'clientzone', 'videos']);
 	});
 
 	it('links a configured app and shows its host', () => {

@@ -12,7 +12,9 @@
 		// Page with a pen: articles.
 		cms: 'M6 3h8l4 4v6 M14 3v4h4 M6 3v18h6 M9 9h4 M9 13h3 M15.5 21l-1 .5.5-1 5-5 .5.5z',
 		// Receipt: quotes and invoices.
-		clientzone: 'M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5z M9 8h6 M9 12h6 M9 16h3'
+		clientzone: 'M6 3h12v18l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5z M9 8h6 M9 12h6 M9 16h3',
+		// Upright phone screen with a play button: short videos.
+		videos: 'M7 2h10v20H7z M10.5 9v6l4.5-3z'
 	};
 </script>
 

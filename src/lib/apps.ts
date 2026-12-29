@@ -1,5 +1,5 @@
 /** The internal apps shown as tiles on the portal, in this order. */
-export type AppId = 'operational' | 'cms' | 'clientzone';
+export type AppId = 'operational' | 'cms' | 'clientzone' | 'videos';
 
 export type AppTile = {
 	id: AppId;
@@ -26,6 +26,11 @@ const APPS: { id: AppId; name: string; description: string }[] = [
 		id: 'clientzone',
 		name: 'Client zone admin',
 		description: 'Leads, quotes, sales, partners and payouts.'
+	},
+	{
+		id: 'videos',
+		name: 'Video board',
+		description: 'Daily TikTok videos to post, with captions and who posted what.'
 	}
 ];
 
