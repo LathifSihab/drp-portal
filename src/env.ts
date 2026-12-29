@@ -42,5 +42,9 @@ export const variables = defineEnvVars({
 	CLIENTZONE_ADMIN_URL: {
 		description: 'Client zone admin pages address (…/admin) for its tile.',
 		schema: appUrl
+	},
+	VIDEOS_URL: {
+		description: 'Video board (daily TikTok videos) address for its tile.',
+		schema: appUrl
 	}
 });
